@@ -1,0 +1,23 @@
+# данные (изображения — слишком большие для GitHub, хранить отдельно)
+data/
+*.npz
+
+# результаты обучения (генерируются кодом, не нужно хранить в репозитории)
+model_checkpoint.pkl
+history_real.json
+metrics_real.json
+history.json
+metrics.json
+phase_records.json
+
+# служебные файлы Python
+__pycache__/
+*.pyc
+*.pyo
+
+# служебные файлы PyCharm
+.idea/
+
+# служебные файлы ОС
+.DS_Store
+Thumbs.db
